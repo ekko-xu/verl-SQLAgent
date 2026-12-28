@@ -10,6 +10,7 @@ from pathlib import Path
 from verl_sqlagent.data.prompt_budget import single_turn
 from verl_sqlagent.env.sql_normalize import extract_solution
 from verl_sqlagent.eval.panels import BASE, load, save
+from verl_sqlagent.eval.schedule import batches
 from verl_sqlagent.m1 import frozen
 from verl_sqlagent.m1 import runtime as rt
 from verl_sqlagent.m1.gates import read
@@ -195,7 +196,7 @@ async def batch(loops, client, tokenizer, rows, gold, arm, draws, directory, pri
     }
 
 
-async def run(out, arms, panels, draws, adapter, prior):
+async def run(out, arms, panels, plan, adapter, prior):
     from transformers import AutoTokenizer
     from vllm.lora.request import LoRARequest
     from vllm.v1.engine.async_llm import AsyncLLM
@@ -216,22 +217,19 @@ async def run(out, arms, panels, draws, adapter, prior):
             print("loaded frozen LoRA", request.lora_int_id, flush=True)
         client = frozen.Client(Engine(engine, request))
         loops = make_loops(frozen.config(), tokenizer, client)
-        for arm in arms:
-            for rows, gold in panels.values():
-                receipt = await batch(loops, client, tokenizer, rows, gold, arm, draws, out, prior)
-                receipts.append(receipt)
-                save(out / "progress.json", receipts)
+        for arm, key, draws in plan:
+            rows, gold = panels[key]
+            receipt = await batch(loops, client, tokenizer, rows, gold, arm, draws, out, prior)
+            receipts.append(receipt)
+            save(out / "progress.json", receipts)
     finally:
         engine.shutdown()
     return receipts
 
 
-def launch(arms, keys, draws=False, adapter=None, prior=None):
+def launch(arms, keys, draws=False, adapter=None, prior=None, *, plus_k8=False, seal=None):
+    plan = batches(arms, keys, draws, plus_k8)
     baseline = arms == ["0a", "0b"] and not draws and not adapter
-    if not baseline and not (len(arms) == 1 and arms[0] in {"0a", "0b", "2", "3"}):
-        raise ValueError("invalid frozen arm")
-    if draws and keys != ["test_bird"]:
-        raise ValueError("8 draws restricted to BIRD")
     if bool(adapter) != (arms[0] in {"2", "3"}):
         raise ValueError("missing or unexpected weights")
     if adapter:
@@ -244,7 +242,7 @@ def launch(arms, keys, draws=False, adapter=None, prior=None):
             or selection["config_sha256"] != rt.sha(adapter / "adapter_config.json")
         ):
             raise ValueError("only the val-selected, immutable adapter may be scored")
-    panels = {k: load(k) for k in keys}
+    panels = {k: load(k) for k in dict.fromkeys(t[1] for t in plan)}
     protocol = {
         "arms": arms,
         "splits": keys,
@@ -255,6 +253,10 @@ def launch(arms, keys, draws=False, adapter=None, prior=None):
         "sampling": "temp0.8/top_p0.95" if draws else "greedy",
         "weights": rt.sha(adapter / "adapter_model.safetensors") if adapter else None,
     }
+    if plus_k8:
+        protocol["plus_k8"] = True
+    if seal:
+        protocol["training_seal"] = seal
     if prior:
         prior = prior.resolve(strict=True)
         start = read(prior / "start.json")
@@ -268,7 +270,7 @@ def launch(arms, keys, draws=False, adapter=None, prior=None):
     with rt.project_devices(
         stage, extra={"protocol": protocol, "resume": str(prior) if prior else None}
     ) as out:
-        results = asyncio.run(run(out, arms, panels, draws, adapter, prior))
+        results = asyncio.run(run(out, arms, panels, plan, adapter, prior))
     save(
         out / "complete.json",
         {
@@ -278,6 +280,7 @@ def launch(arms, keys, draws=False, adapter=None, prior=None):
         },
     )
     print("FROZEN COMPLETE", out, flush=True)
+    return out
 
 
 async def check_cpu():
@@ -323,10 +326,14 @@ async def check_cpu():
             "db_id": public["db_id"],
             "question_id": public["question_id"],
         }
-        for arm, request in [("0a", None), ("0b", None), ("2", LoRARequest("fixture", 2, temp))]:
+        for arm in ("0a", "0b", "2", "3"):
+            request = LoRARequest(f"fixture{arm}", int(arm), temp) if arm in ("2", "3") else None
             assert arguments(request).enable_lora == bool(request)
             client = frozen.Client(Engine(EngineFixture(), request))
             loops = make_loops(frozen.config(), tokenizer, client)
-            rec = await sample(loops, client, tokenizer, public, gold, arm, 0)
-            assert rec["format_ok"] and normalize_sql(rec["sql"]) == "SELECT 1;"
-    print("MOCK PASS CPU ONLY, greedy single, multi and LoRA request", flush=True)
+            for draw in (0, 1, 8):
+                rec = await sample(loops, client, tokenizer, public, gold, arm, draw)
+                assert rec["format_ok"] and normalize_sql(rec["sql"]) == "SELECT 1;"
+                assert not client.events and rec["draw"] == draw
+                assert rec["sampling"] == profile(public["index"], draw)
+    print("MOCK PASS CPU ONLY, 4 arms, greedy and K8 boundary draws", flush=True)

@@ -8,6 +8,7 @@ from statistics import fmean
 
 from verl_sqlagent.eval.frozen_run import jobs, profile
 from verl_sqlagent.eval.panels import BASE, load
+from verl_sqlagent.eval.schedule import declared
 from verl_sqlagent.m1 import runtime as rt
 from verl_sqlagent.m1.day1_data import MANIFEST
 from verl_sqlagent.m1.day1_metrics import confidence
@@ -55,9 +56,7 @@ def fetch_panel(directory, arm, split, *, k8=False, adapter=None):
         and start["gates"]["manifest"] == MANIFEST
         and start["gates"]["model_inventory"] == start["model_inventory"]
         and protocol["panels"] == rt.sha(BASE / "index.json")
-        and arm in protocol["arms"]
-        and split in protocol["splits"]
-        and protocol["k8"] == k8
+        and (arm, split, k8) in declared(protocol)
         and protocol["weights"] == adapter
         and (adapter is None) == (arm in {"0a", "0b"})
     ):

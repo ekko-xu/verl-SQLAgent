@@ -8,6 +8,7 @@ from pathlib import Path
 from statistics import fmean
 
 from verl_sqlagent.data.frozen_copy import EXPECTED
+from verl_sqlagent.eval.schedule import declared, name
 from verl_sqlagent.m1.gates import read
 from verl_sqlagent.m1.runtime import ROOT
 from verl_sqlagent.persist import PERSIST
@@ -93,16 +94,16 @@ def summary(out):
         p = start["protocol"]
         info["generated"] = {}
         count = 0
-        for a in p["arms"]:
-            for key in p["splits"]:
-                path = out / f"{a}-{key}-{'k8' if p['k8'] else 'greedy'}.jsonl"
-                n = 2400 if p["k8"] else EXPECTED[key][1]
-                num = 0
-                if path.exists():
-                    with path.open("rb") as f:
-                        num = sum(s.endswith(b"\n") for s in f)
-                info["generated"][f"{a}-{key}"] = [num, n]
-                count += num
+        for task in declared(p):
+            a, key, k8 = task
+            path = out / name(task)
+            n = 2400 if k8 else EXPECTED[key][1]
+            num = 0
+            if path.exists():
+                with path.open("rb") as f:
+                    num = sum(s.endswith(b"\n") for s in f)
+            info["generated"][path.stem] = [num, n]
+            count += num
         info["sum"] = count
     if (PERSIST / "latest/receipt.json").is_file():
         info["latest_snapshot"] = read(PERSIST / "latest/receipt.json")["snapshot"]
