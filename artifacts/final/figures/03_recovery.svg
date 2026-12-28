@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1014" viewBox="0 0 1480 1014" role="img">
+<title>Tool feedback and robustness to changed rows</title>
+<desc>BIRD-dev  ·  The top panel groups final outcomes by the first tool response. The lower panel reuses frozen SQL on altered data.</desc>
+<metadata>{&quot;commits&quot;: {&quot;2&quot;: &quot;5f86bc82f76f2a93b4544207ae358f0948722209&quot;, &quot;3&quot;: &quot;f0419b3bd7a5c51044eef7e0a92668b8e4549cd8&quot;}, &quot;experiment&quot;: &quot;frozen test&quot;, &quot;footer&quot;: &quot;1 accelerator (64 GiB)   /   Updates  2: 80   3: 80     Git 98c505d61ba3     Data 70e8c9cecfd5     Statistics b8084e9455ca&quot;, &quot;git&quot;: &quot;98c505d61ba36e2a6f1d632066e9b7ee5386d12b&quot;, &quot;hardware&quot;: &quot;1 accelerator (64 GiB)&quot;, &quot;inputs&quot;: {&quot;artifacts/evaluation/frozen/20261228-122446/2-test_bird-greedy.jsonl&quot;: &quot;7421425861d0378735fe86ba6dff4a546071475ad6d12c6eb1e9ef5df5adb15d&quot;, &quot;artifacts/evaluation/frozen/20261228-122446/2-test_spider-greedy.jsonl&quot;: &quot;b1aea92c5535cb08c5715a50aa55039ed5188f09607910065b24b06b8b82269e&quot;, &quot;artifacts/evaluation/frozen/20261228-163039/3-test_bird-greedy.jsonl&quot;: &quot;785eec0a2170b02092084054fad77edfdd3d996e125b80aa96ec14ac814d908e&quot;, &quot;artifacts/evaluation/frozen/20261228-163039/3-test_bird-k8.jsonl&quot;: &quot;f10b788c0a233130180a4275e75e28674304dbc12fcfc8880a22aded15102310&quot;, &quot;artifacts/evaluation/frozen/20261228-163039/3-test_spider-greedy.jsonl&quot;: &quot;ba060a5498487e96f410a665a1f58a0e6ecdb0e47aa3203aab0019c183e65c06&quot;, &quot;artifacts/evaluation/frozen/20261228-163039/3-test_spider_real-greedy.jsonl&quot;: &quot;2d7f46a8c5cd41b6017c3fdbdb6087c93f53f2b1c710be003726395b54a702ea&quot;, &quot;artifacts/evaluation/frozen/20261228-173318/2-test_bird-k8.jsonl&quot;: &quot;be8d42862edf4efdcd7956ad689fddeba557add4aa477e4cc0794d3b2ff06728&quot;, &quot;artifacts/evaluation/frozen/20261228-173318/2-test_spider_real-greedy.jsonl&quot;: &quot;6bbae22756a2e17ee5179994a7b2527fe52cffc68cdd2bbc4c139117e5d49e82&quot;, &quot;artifacts/evaluation/frozen/20261228-175804/0a-test_bird-k8.jsonl&quot;: &quot;19faf04b761b3053db2c1d93a5dc5a93a54132a2fb694690f0d993673825b803&quot;, &quot;artifacts/evaluation/frozen/20261228-175804/0b-test_bird-k8.jsonl&quot;: &quot;4c926f25a1865146e3319bdb661821801d9675489e12c76c9f757d960ab2fe2b&quot;, &quot;artifacts/m2/baseline/20261228-083259/0a-test_bird-greedy.jsonl&quot;: &quot;7d2f12e8898650ff75ab6d1fd80ef4e615b7f114ff08c36e0376203592d9d1d8&quot;, &quot;artifacts/m2/baseline/20261228-083259/0a-test_spider-greedy.jsonl&quot;: &quot;badf9768dc4993a2c1949b1279bde51f69918b0d83c5b6568c94de012d423b32&quot;, &quot;artifacts/m2/baseline/20261228-083259/0a-test_spider_real-greedy.jsonl&quot;: &quot;d96ce3200dc441b04756e79ac84574ba5ce7fe1cff36a5563d10786c41d864fa&quot;, &quot;artifacts/m2/baseline/20261228-083259/0b-test_bird-greedy.jsonl&quot;: &quot;4da25a7af2462118b3b75530dadb95b161465f9db622a683fc29f00dc49ab5f9&quot;, &quot;artifacts/m2/baseline/20261228-083259/0b-test_spider-greedy.jsonl&quot;: &quot;26887a518b2ee895904b473b72d92bfdbfabe78e492ebf64dac141829c4d6e2e&quot;, &quot;artifacts/m2/baseline/20261228-083259/0b-test_spider_real-greedy.jsonl&quot;: &quot;80fb2dd1d23891e7f80b1d3b7463bc39f7e0b3d98dfa284840e2223779d8d0a1&quot;}, &quot;manifest&quot;: &quot;70e8c9cecfd5780e1cad6a647ba61fe88759e3b99764c1167f7a0eaafed347a4&quot;, &quot;statistics_sha256&quot;: &quot;b8084e9455ca92823bbd2f429b762d11b99eaa872aadb7f69002b240a8b64a9d&quot;, &quot;updates&quot;: {&quot;2&quot;: 80, &quot;3&quot;: 80}}</metadata>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="48" y="33" width="38" height="5" fill="#007D73"/>
+<text x="99" y="41" text-anchor="start" fill="#007D73" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">VERL-SQLAGENT    /    FROZEN TEST</text>
+<text x="1430" y="42" text-anchor="end" fill="#4C6276" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">FIG.  03</text>
+<text x="48" y="94" text-anchor="start" fill="#152B41" font-size="37" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Tool feedback and robustness to changed rows</text>
+<text x="48" y="132" text-anchor="start" fill="#4C6276" font-size="19" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">BIRD-dev  ·  The top panel groups final outcomes by the first tool response. The lower panel reuses frozen SQL on altered data.</text>
+<polyline points="48.00,158.00 1432.00,158.00" fill="none" stroke="#D8E2EB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="48.00,949.00 1432.00,949.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="977" text-anchor="start" fill="#4C6276" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">1 accelerator (64 GiB)   /   Updates  2: 80   3: 80     Git 98c505d61ba3     Data 70e8c9cecfd5     Statistics b8084e9455ca</text>
+<text x="49" y="206" text-anchor="start" fill="#152B41" font-size="23" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">A    Final EX within each first-response group</text>
+<text x="433" y="253" text-anchor="middle" fill="#4C6276" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">SQL error</text>
+<text x="716" y="253" text-anchor="middle" fill="#4C6276" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Empty result</text>
+<text x="1000" y="253" text-anchor="middle" fill="#4C6276" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Rows returned</text>
+<text x="1283" y="253" text-anchor="middle" fill="#4C6276" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">No tool</text>
+<text x="52" y="309" text-anchor="start" fill="#53677C" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">0a  Single turn</text>
+<rect x="296" y="273" width="274" height="60" fill="#F2F6FA"/>
+<text x="433" y="309" text-anchor="middle" fill="#4C6276" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">N/A</text>
+<rect x="579" y="273" width="274" height="60" fill="#F2F6FA"/>
+<text x="716" y="309" text-anchor="middle" fill="#4C6276" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">N/A</text>
+<rect x="863" y="273" width="274" height="60" fill="#F2F6FA"/>
+<text x="1000" y="309" text-anchor="middle" fill="#4C6276" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">N/A</text>
+<rect x="1146" y="273" width="274" height="60" fill="#bcdfdd"/>
+<text x="1256" y="309" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">44.3%</text>
+<text x="1275" y="309" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">679 / 1534</text>
+<text x="52" y="375" text-anchor="start" fill="#AD5219" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">0b  Multi-turn</text>
+<rect x="296" y="339" width="274" height="60" fill="#e5efee"/>
+<text x="406" y="375" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">13.0%</text>
+<text x="425" y="375" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">19 / 146</text>
+<rect x="579" y="339" width="274" height="60" fill="#eff3f3"/>
+<text x="689" y="375" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">5.4%</text>
+<text x="708" y="375" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">9 / 166</text>
+<rect x="863" y="339" width="274" height="60" fill="#b9dedc"/>
+<text x="973" y="375" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">47.0%</text>
+<text x="992" y="375" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">571 / 1214</text>
+<rect x="1146" y="339" width="274" height="60" fill="#c5e3e1"/>
+<text x="1256" y="375" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">37.5%</text>
+<text x="1275" y="375" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">3 / 8</text>
+<text x="52" y="441" text-anchor="start" fill="#007D73" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">2  Trajectory GRPO</text>
+<rect x="296" y="405" width="274" height="60" fill="#e0edec"/>
+<text x="406" y="441" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">16.4%</text>
+<text x="425" y="441" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">24 / 146</text>
+<rect x="579" y="405" width="274" height="60" fill="#eaf1f1"/>
+<text x="689" y="441" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">8.7%</text>
+<text x="708" y="441" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">14 / 161</text>
+<rect x="863" y="405" width="274" height="60" fill="#b0dad8"/>
+<text x="973" y="441" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">54.3%</text>
+<text x="992" y="441" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">661 / 1217</text>
+<rect x="1146" y="405" width="274" height="60" fill="#a8d7d4"/>
+<text x="1256" y="441" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">60.0%</text>
+<text x="1275" y="441" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">6 / 10</text>
+<text x="52" y="507" text-anchor="start" fill="#7540B5" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">3  Turn credit</text>
+<rect x="296" y="471" width="274" height="60" fill="#dbebea"/>
+<text x="406" y="507" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">20.5%</text>
+<text x="425" y="507" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">26 / 127</text>
+<rect x="579" y="471" width="274" height="60" fill="#deeceb"/>
+<text x="689" y="507" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">18.3%</text>
+<text x="708" y="507" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">28 / 153</text>
+<rect x="863" y="471" width="274" height="60" fill="#acd9d6"/>
+<text x="973" y="507" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">57.1%</text>
+<text x="992" y="507" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">709 / 1242</text>
+<rect x="1146" y="471" width="274" height="60" fill="#c0e1df"/>
+<text x="1256" y="507" text-anchor="end" fill="#152B41" font-size="20" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">41.7%</text>
+<text x="1275" y="507" text-anchor="start" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">5 / 12</text>
+<text x="51" y="568" text-anchor="start" fill="#4C6276" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Each cell shows the pass rate and the number correct out of the questions in that group. N/A indicates no observations.</text>
+<polyline points="48.00,595.00 1432.00,595.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="49" y="640" text-anchor="start" fill="#152B41" font-size="23" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">B    How often a correct SQL prediction stays correct after resampling</text>
+<text x="51" y="678" text-anchor="start" fill="#4C6276" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Of 200 questions, 198 have executable gold queries on both databases. The gold result changed on 102.</text>
+<text x="315" y="725" text-anchor="start" fill="#152B41" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">All comparable questions</text>
+<polyline points="315.00,739.00 851.00,739.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52" y="774" text-anchor="start" fill="#53677C" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">0a  Single turn</text>
+<polyline points="315.00,769.00 623.00,769.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="606.35,769.00 623.00,769.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="606.35,765.00 606.35,773.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="623.00,765.00 623.00,773.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="616.0" cy="769" r="5.5" fill="#53677C"/>
+<text x="848" y="775" text-anchor="end" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">97.7%  (86/88)</text>
+<text x="52" y="813" text-anchor="start" fill="#AD5219" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">0b  Multi-turn</text>
+<polyline points="315.00,808.00 623.00,808.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="578.42,808.00 615.92,808.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="578.42,804.00 578.42,812.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="615.92,804.00 615.92,812.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="601.0" cy="808" r="5.5" fill="#AD5219"/>
+<text x="848" y="814" text-anchor="end" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">92.9%  (78/84)</text>
+<text x="52" y="852" text-anchor="start" fill="#007D73" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">2  Trajectory GRPO</text>
+<polyline points="315.00,847.00 623.00,847.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="591.89,847.00 619.42,847.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="591.89,843.00 591.89,851.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="619.42,843.00 619.42,851.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="607.1237113402062" cy="847" r="5.5" fill="#007D73"/>
+<text x="848" y="853" text-anchor="end" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">94.8%  (92/97)</text>
+<text x="52" y="891" text-anchor="start" fill="#7540B5" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">3  Turn credit</text>
+<polyline points="315.00,886.00 623.00,886.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="579.00,886.00 615.17,886.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="579.00,882.00 579.00,890.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="615.17,882.00 615.17,890.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600.5999999999999" cy="886" r="5.5" fill="#7540B5"/>
+<text x="848" y="892" text-anchor="end" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">92.7%  (102/110)</text>
+<text x="885" y="725" text-anchor="start" fill="#152B41" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Changed gold result only</text>
+<polyline points="885.00,739.00 1421.00,739.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="885.00,769.00 1193.00,769.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1156.76,769.00 1193.00,769.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1156.76,765.00 1156.76,773.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1193.00,765.00 1193.00,773.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1177.9756097560976" cy="769" r="5.5" fill="#53677C"/>
+<text x="1418" y="775" text-anchor="end" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">95.1%  (39/41)</text>
+<polyline points="885.00,808.00 1193.00,808.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1116.00,808.00 1178.67,808.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1116.00,804.00 1116.00,812.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1178.67,804.00 1178.67,812.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1151.0" cy="808" r="5.5" fill="#AD5219"/>
+<text x="1418" y="814" text-anchor="end" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">86.4%  (38/44)</text>
+<polyline points="885.00,847.00 1193.00,847.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1132.90,847.00 1185.84,847.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1132.90,843.00 1132.90,851.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1185.84,843.00 1185.84,851.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1160.9166666666667" cy="847" r="5.5" fill="#007D73"/>
+<text x="1418" y="853" text-anchor="end" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">89.6%  (43/48)</text>
+<polyline points="885.00,886.00 1193.00,886.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1109.46,886.00 1176.35,886.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1109.46,882.00 1109.46,890.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1176.35,882.00 1176.35,890.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1147.3703703703704" cy="886" r="5.5" fill="#7540B5"/>
+<text x="1418" y="892" text-anchor="end" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">85.2%  (46/54)</text>
+<text x="51" y="929" text-anchor="start" fill="#4C6276" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Retention scale from 0 to 100%. Whiskers show paired 95% intervals. A failed retest alone does not establish cheating.</text>
+</svg>

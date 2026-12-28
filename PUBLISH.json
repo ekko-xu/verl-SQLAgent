@@ -11,9 +11,44 @@
       "sha256": "fb0ebbb22da58e63154ab2a487c41357464218a38175d2c8dbdf74ed78da790e"
     },
     "README.md": {
-      "bytes": 880,
+      "bytes": 4027,
       "mode": "100644",
-      "sha256": "6e968e2533017ad7170eda96df5d55ce1647b4d67d66202fa2d287998d573ead"
+      "sha256": "dff7797c8b85fd57dc9079acc9429007ef2a54d96856e9b8fa969c701f86b2c9"
+    },
+    "artifacts/final/SHA256SUMS": {
+      "bytes": 519,
+      "mode": "100644",
+      "sha256": "34aeaca9eb7d10b707b7332e14fdf65b9d4ca87ced3f67f5221bd448c0477b9a"
+    },
+    "artifacts/final/figures/01_execution.svg": {
+      "bytes": 32836,
+      "mode": "100644",
+      "sha256": "075997c2fd0124eb738d9a69afe94fdd4cb56a6bf287128e9cfb48fa6415d6f5"
+    },
+    "artifacts/final/figures/02_sampling.svg": {
+      "bytes": 19492,
+      "mode": "100644",
+      "sha256": "271284712391a76e68334a615b886ebb40068d67c998a233f280228b7cabf479"
+    },
+    "artifacts/final/figures/03_recovery.svg": {
+      "bytes": 21391,
+      "mode": "100644",
+      "sha256": "c044854315758b24338fd3c322ad3500c12690d882d202fc3673c2363959c838"
+    },
+    "artifacts/final/figures/04_training.svg": {
+      "bytes": 49313,
+      "mode": "100644",
+      "sha256": "5971a167fc244fab8afa6ebdea467890a11499b097fd6bb0b22ec32d23aba80f"
+    },
+    "artifacts/final/report.md": {
+      "bytes": 24355,
+      "mode": "100644",
+      "sha256": "1d0200e50baa5fcbef03b460221528d14dfb309c63e5cf8957fd041b7e6fbc12"
+    },
+    "artifacts/final/statistics.json": {
+      "bytes": 339695,
+      "mode": "100644",
+      "sha256": "ec668dc7ce82938b3ceb4eab1a63570812b83d6280d720eb6bd1dc060b4c9aad"
     },
     "artifacts/m2/report.md": {
       "bytes": 3698,
@@ -80,6 +115,16 @@
       "mode": "100644",
       "sha256": "ef6018cbfbd9a83a270cf93dcee009a4b57bb75f71fe2a63339b25c424a60ccc"
     },
+    "docs/REPRODUCE.md": {
+      "bytes": 1211,
+      "mode": "100644",
+      "sha256": "c149d7faa77d4e27d4787d62870bec30cbacda95385c0de756d109ae670ca33e"
+    },
+    "docs/RESULTS.md": {
+      "bytes": 7208,
+      "mode": "100644",
+      "sha256": "9184cad37160ea7869fa6c6d418ea272044c2eeb08c1eaa0198063670fd17720"
+    },
     "docs/TRAINING.md": {
       "bytes": 5415,
       "mode": "100644",
@@ -134,6 +179,11 @@
       "bytes": 2806,
       "mode": "100644",
       "sha256": "8930d78d18f4c75a4b1d97b1ec187554d3b945d663e2f69b9183e26795fda523"
+    },
+    "scripts/document_main.py": {
+      "bytes": 18436,
+      "mode": "100644",
+      "sha256": "7b2797286c752e8d9062e6738d4a83d28e19c26b5d0f422ad0bd70c7f48bc2f2"
     },
     "scripts/export_m1.py": {
       "bytes": 5003,
@@ -766,6 +816,6 @@
       "sha256": "29bbb599a659c243b918375b0c876b77d90b4765b981b9363d878cd71c918c6e"
     }
   },
-  "label": "m3",
-  "source_commit": "98c505d61ba36e2a6f1d632066e9b7ee5386d12b"
+  "label": "m5",
+  "source_commit": "320a8c123e083a1f2a05a7d8740937d6a7160569"
 }
