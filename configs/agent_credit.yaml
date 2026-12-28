@@ -1,0 +1,3 @@
+# This entry is loaded only by the matched credit run. Both arms use the same parquet.
+- name: tool_agent
+  _target_: verl_sqlagent.rl.credit_plugin.CreditLoop

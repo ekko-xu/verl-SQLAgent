@@ -1,0 +1,16 @@
+tools:
+  - class_name: verl_sqlagent.tools.sqlite_tool.SQLiteTool
+    config:
+      type: native
+    tool_schema:
+      type: function
+      function:
+        name: execute_sql
+        description: Run one read-only SQLite query on the current database.
+        parameters:
+          type: object
+          properties:
+            sql:
+              type: string
+              description: A single read-only SQLite statement.
+          required: [sql]

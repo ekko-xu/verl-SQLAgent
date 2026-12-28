@@ -1,0 +1,7 @@
+# Offline fixtures only. No model, tokenizer, service or GPU.
+seed: 42
+group_size: 8
+bootstrap_draws: 20000
+max_assistant_turns: 5
+gamma: 0.90
+lam: 0.20

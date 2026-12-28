@@ -1,0 +1,6 @@
+# M3 protocol only. M0 never generates trajectories.
+provider: deepseek
+source: BIRD-train
+split: train
+max_trajectories: 500
+epochs: 1

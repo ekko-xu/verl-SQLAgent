@@ -1,0 +1,71 @@
+# paired overlay. M1 uses only the guarded synthetic two-step entry point.
+algorithm:
+  adv_estimator: grpo
+  norm_adv_by_std_in_grpo: false
+  use_kl_in_reward: false
+data:
+  max_prompt_length: 2048
+  max_response_length: 3072
+  train_batch_size: 16
+  return_raw_chat: true
+  seed: 42
+actor_rollout_ref:
+  hybrid_engine: true
+  model:
+    path: /srv/example/shared-model
+    use_remove_padding: false
+    override_config:
+      attn_implementation: sdpa
+    enable_gradient_checkpointing: true
+    lora_rank: 32
+    lora_alpha: 64
+    target_modules: all-linear
+  actor:
+    strategy: fsdp
+    fsdp_config:
+      param_offload: true
+    optim:
+      lr: 2.0e-5
+    ppo_mini_batch_size: 16
+    ppo_micro_batch_size_per_gpu: 1
+    clip_ratio_low: 0.20
+    clip_ratio_high: 0.28
+    use_kl_loss: true
+    kl_loss_coef: 0.005
+    kl_loss_type: low_var_kl
+  rollout:
+    name: vllm
+    mode: async
+    tensor_model_parallel_size: 2
+    seed: 42
+    n: 8
+    temperature: 0.8
+    top_p: 0.95
+    load_format: safetensors
+    gpu_memory_utilization: 0.40
+    log_prob_micro_batch_size_per_gpu: 1
+    agent:
+      default_agent_loop: tool_agent
+    multi_turn:
+      enable: true
+      max_assistant_turns: 5
+      max_parallel_calls: 1
+      max_tool_response_length: 900  # upstream counts chars, SQLiteTool enforces 250 tokens
+      tool_config_path: configs/tools_sqlite.yaml
+  ref:
+    log_prob_micro_batch_size_per_gpu: 1
+    fsdp_config:
+      param_offload: true
+reward:
+  reward_model:
+    enable: false
+  reward_manager:
+    source: register
+    name: naive
+  custom_reward_function:
+    path: src/verl_sqlagent/rewards/verl_reward.py
+    name: compute_score
+trainer:
+  n_gpus_per_node: 2
+  save_freq: 20
+  test_freq: 20
