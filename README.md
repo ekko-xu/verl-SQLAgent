@@ -1,5 +1,9 @@
 # verl-SQLAgent
 
+[查看 Scaled-v2 加量实验](artifacts/scaled_v2/REPORT.md) · [五组统计与置信区间](artifacts/scaled_v2/statistics.json)
+
+加量实验第 40 步在 val-200 答对 124 题，BIRD-dev、Spider-dev 和 Spider-Realistic 分别为 47.20%、68.47% 和 62.80%。主线 Arm 3 在三套题上仍有最高的贪心执行准确率。加量实验按主线 BIRD-dev 选择了算法，该集结果用于探索。下文保留 M5 主线结论。
+
 用强化学习训练 Qwen3-4B-Instruct-2507 检查 SQLite 数据库、读取报错或空结果，再提交 SQL。模型最多调用四次只读工具。训练时，数据库返回的内容只作下文的输入，模型对这些观察内容的直接损失梯度为零。
 
 ## 主要发现

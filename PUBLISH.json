@@ -11,9 +11,9 @@
       "sha256": "fb0ebbb22da58e63154ab2a487c41357464218a38175d2c8dbdf74ed78da790e"
     },
     "README.md": {
-      "bytes": 4027,
+      "bytes": 4470,
       "mode": "100644",
-      "sha256": "dff7797c8b85fd57dc9079acc9429007ef2a54d96856e9b8fa969c701f86b2c9"
+      "sha256": "36ef0391f4fc175d269a1307f90a37c336261fd883f6d108dffa45aafff8d79b"
     },
     "artifacts/final/SHA256SUMS": {
       "bytes": 519,
@@ -69,6 +69,31 @@
       "bytes": 25216,
       "mode": "100644",
       "sha256": "8f45e465bda75694e6d64ae6298fd00ed9c646cef277f6e8d55888a20e4b7cbc"
+    },
+    "artifacts/scaled_v2/REPORT.md": {
+      "bytes": 24702,
+      "mode": "100644",
+      "sha256": "3345bedc4c91a45b26b1a126ca584cc03d74185d84f135eaeeeab4dcfa155100"
+    },
+    "artifacts/scaled_v2/SHA256SUMS": {
+      "bytes": 334,
+      "mode": "100644",
+      "sha256": "b1c78128c6a2ffc79fb58164acacdceb3131d01bae253352b39680f44d751f19"
+    },
+    "artifacts/scaled_v2/figures/comparison.svg": {
+      "bytes": 25857,
+      "mode": "100644",
+      "sha256": "64b657bf42a2e0770c2d521d167e84f34fe192d51a02c3d3145bd57181347de0"
+    },
+    "artifacts/scaled_v2/figures/training.svg": {
+      "bytes": 21046,
+      "mode": "100644",
+      "sha256": "e964dd64e38c94f8a6f166c803c149cdbb8a5659d4572745d86fd371657003c0"
+    },
+    "artifacts/scaled_v2/statistics.json": {
+      "bytes": 337127,
+      "mode": "100644",
+      "sha256": "50480dde70af1b83b7d7d1b28d6421db75d64dabc36e40c0bd8488ff7ad06b64"
     },
     "configs/agent_credit.yaml": {
       "bytes": 160,
@@ -185,6 +210,11 @@
       "mode": "100644",
       "sha256": "7b2797286c752e8d9062e6738d4a83d28e19c26b5d0f422ad0bd70c7f48bc2f2"
     },
+    "scripts/eval_scaled.py": {
+      "bytes": 632,
+      "mode": "100644",
+      "sha256": "d04756133c301d43030d74e7f8945a6022efe40ce5b752dcf2df2cb58873c05d"
+    },
     "scripts/export_m1.py": {
       "bytes": 5003,
       "mode": "100644",
@@ -265,6 +295,11 @@
       "mode": "100644",
       "sha256": "46f6c7fa1c4013a5d8c0f86161bad7f92a79346d50cb626fde07381eabfed13c"
     },
+    "scripts/report_scaled.py": {
+      "bytes": 3360,
+      "mode": "100644",
+      "sha256": "b96d15cf1c9cc51c88b009a04069b2ac6a09ec8b041b777a86d2da37cedd5e55"
+    },
     "scripts/run_day0_verl_smoke.py": {
       "bytes": 2613,
       "mode": "100644",
@@ -279,6 +314,11 @@
       "bytes": 1746,
       "mode": "100644",
       "sha256": "8a3168af849d60ae5819ca2f50258fa964eb356ade13cedba85e3a6f8042c6d0"
+    },
+    "scripts/run_scaled_train.py": {
+      "bytes": 5064,
+      "mode": "100644",
+      "sha256": "0cf135e42f30ea78f4ded2fa5661b1f3bc57d729fcad61e6942ef4d2edcee7bb"
     },
     "scripts/run_smoke_cpu.py": {
       "bytes": 11853,
@@ -665,6 +705,56 @@
       "mode": "100644",
       "sha256": "df507227057481d013c3d4d9cbd612b62558967d9ebeb91af11dbd6a00de3e38"
     },
+    "src/verl_sqlagent/scaled/__init__.py": {
+      "bytes": 54,
+      "mode": "100644",
+      "sha256": "e2b7836377e42fef450cc2ba2d5c61a9505be90a34cb05cefa0ec5f851f88be3"
+    },
+    "src/verl_sqlagent/scaled/aggregate.py": {
+      "bytes": 6292,
+      "mode": "100644",
+      "sha256": "cc9211cce9dd3311bcfa0c7f5216d0eae561eb62af4e288fdc3d7f232724c77d"
+    },
+    "src/verl_sqlagent/scaled/audit.py": {
+      "bytes": 4351,
+      "mode": "100644",
+      "sha256": "2c77e09ebab8543e07852a8da2effcce8230732d6b1af42bf5898c6f4ff484d9"
+    },
+    "src/verl_sqlagent/scaled/config.py": {
+      "bytes": 11633,
+      "mode": "100644",
+      "sha256": "2c4f3bc0700efb0133277959c524b6bd202b4b3a625ae1b06969885bbdc8ab05"
+    },
+    "src/verl_sqlagent/scaled/evaluate.py": {
+      "bytes": 5425,
+      "mode": "100644",
+      "sha256": "6bdf34e547b6bc1241019b9309c32161152b4dfcf9fa6665ec1f31d790e5e44f"
+    },
+    "src/verl_sqlagent/scaled/figures.py": {
+      "bytes": 5772,
+      "mode": "100644",
+      "sha256": "37f4ecde096cf08c8a538732fee8c61ab27c5f64301b7d72f9e73ce792ec8c42"
+    },
+    "src/verl_sqlagent/scaled/plan.py": {
+      "bytes": 6712,
+      "mode": "100644",
+      "sha256": "fe5703841b99130c8de7cc0030768274d51c4b90de92bc4541a9f6e5baf38d9a"
+    },
+    "src/verl_sqlagent/scaled/report.py": {
+      "bytes": 11971,
+      "mode": "100644",
+      "sha256": "47bb31b6e1586b686fb74063e48039f610ab67ec4aa6891741a4af688b2b6221"
+    },
+    "src/verl_sqlagent/scaled/results.py": {
+      "bytes": 7037,
+      "mode": "100644",
+      "sha256": "c723b70c11ec7d798886aa3e1ae0cdd056a712ebe9c630881f3a2c93ffadca79"
+    },
+    "src/verl_sqlagent/scaled/runner.py": {
+      "bytes": 3507,
+      "mode": "100644",
+      "sha256": "eba6d0a0b7389f83f18405d0436727eb091cb7d9d098219ae4d21e465bcc4052"
+    },
     "src/verl_sqlagent/tools/__init__.py": {
       "bytes": 0,
       "mode": "100644",
@@ -780,6 +870,16 @@
       "mode": "100644",
       "sha256": "4b98e459c3e2832987888f0adff862ac6e12db42701da4a9b55aa9f6838d49cb"
     },
+    "tests/test_scaled.py": {
+      "bytes": 7449,
+      "mode": "100644",
+      "sha256": "4be46674dcf3f661984d17caf289d108c3a371a347d3d8eeef48c8c5168d60de"
+    },
+    "tests/test_scaled_report.py": {
+      "bytes": 4331,
+      "mode": "100644",
+      "sha256": "0fbcd8c0a6d0cf15bbd48984f41fc62f852b2e2e0c2a4b35fb0580e1be7822f5"
+    },
     "tests/test_signal_transport.py": {
       "bytes": 6615,
       "mode": "100644",
@@ -816,6 +916,6 @@
       "sha256": "29bbb599a659c243b918375b0c876b77d90b4765b981b9363d878cd71c918c6e"
     }
   },
-  "label": "m5",
-  "source_commit": "320a8c123e083a1f2a05a7d8740937d6a7160569"
+  "label": "scaled-v2",
+  "source_commit": "6594d15742249e04feda3a4ff3e9cb4cffd40f19"
 }

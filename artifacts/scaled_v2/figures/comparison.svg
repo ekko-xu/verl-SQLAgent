@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="990" viewBox="0 0 1480 990" role="img">
+<title>Frozen execution accuracy across five policies</title>
+<desc>BIRD-dev informed algorithm choice for Scaled-v2. Points show EX with 95% intervals from 20,000 paired database resamples.</desc>
+<metadata>{&quot;commits&quot;: {&quot;2&quot;: &quot;5f86bc82f76f2a93b4544207ae358f0948722209&quot;, &quot;3&quot;: &quot;f0419b3bd7a5c51044eef7e0a92668b8e4549cd8&quot;, &quot;v2&quot;: &quot;8767fe4ca254ec36d4392ec9a3e89de89d338cee&quot;}, &quot;experiment&quot;: &quot;Scaled-v2 follow-up&quot;, &quot;footer&quot;: &quot;1 accelerator (64 GiB)   /   Updates 2, 3, v2: 80, 80, 57     Git 6594d1574224     Data 70e8c9cecfd5     Statistics 1b5c4afd6b9a&quot;, &quot;git&quot;: &quot;6594d15742249e04feda3a4ff3e9cb4cffd40f19&quot;, &quot;hardware&quot;: &quot;1 accelerator (64 GiB)&quot;, &quot;inputs&quot;: {&quot;artifacts/evaluation/frozen/20261228-122446/2-test_bird-greedy.jsonl&quot;: &quot;7421425861d0378735fe86ba6dff4a546071475ad6d12c6eb1e9ef5df5adb15d&quot;, &quot;artifacts/evaluation/frozen/20261228-122446/2-test_spider-greedy.jsonl&quot;: &quot;b1aea92c5535cb08c5715a50aa55039ed5188f09607910065b24b06b8b82269e&quot;, &quot;artifacts/evaluation/frozen/20261228-163039/3-test_bird-greedy.jsonl&quot;: &quot;785eec0a2170b02092084054fad77edfdd3d996e125b80aa96ec14ac814d908e&quot;, &quot;artifacts/evaluation/frozen/20261228-163039/3-test_bird-k8.jsonl&quot;: &quot;f10b788c0a233130180a4275e75e28674304dbc12fcfc8880a22aded15102310&quot;, &quot;artifacts/evaluation/frozen/20261228-163039/3-test_spider-greedy.jsonl&quot;: &quot;ba060a5498487e96f410a665a1f58a0e6ecdb0e47aa3203aab0019c183e65c06&quot;, &quot;artifacts/evaluation/frozen/20261228-163039/3-test_spider_real-greedy.jsonl&quot;: &quot;2d7f46a8c5cd41b6017c3fdbdb6087c93f53f2b1c710be003726395b54a702ea&quot;, &quot;artifacts/evaluation/frozen/20261228-173318/2-test_bird-k8.jsonl&quot;: &quot;be8d42862edf4efdcd7956ad689fddeba557add4aa477e4cc0794d3b2ff06728&quot;, &quot;artifacts/evaluation/frozen/20261228-173318/2-test_spider_real-greedy.jsonl&quot;: &quot;6bbae22756a2e17ee5179994a7b2527fe52cffc68cdd2bbc4c139117e5d49e82&quot;, &quot;artifacts/evaluation/frozen/20261228-175804/0a-test_bird-k8.jsonl&quot;: &quot;19faf04b761b3053db2c1d93a5dc5a93a54132a2fb694690f0d993673825b803&quot;, &quot;artifacts/evaluation/frozen/20261228-175804/0b-test_bird-k8.jsonl&quot;: &quot;4c926f25a1865146e3319bdb661821801d9675489e12c76c9f757d960ab2fe2b&quot;, &quot;artifacts/m2/baseline/20261228-083259/0a-test_bird-greedy.jsonl&quot;: &quot;7d2f12e8898650ff75ab6d1fd80ef4e615b7f114ff08c36e0376203592d9d1d8&quot;, &quot;artifacts/m2/baseline/20261228-083259/0a-test_spider-greedy.jsonl&quot;: &quot;badf9768dc4993a2c1949b1279bde51f69918b0d83c5b6568c94de012d423b32&quot;, &quot;artifacts/m2/baseline/20261228-083259/0a-test_spider_real-greedy.jsonl&quot;: &quot;d96ce3200dc441b04756e79ac84574ba5ce7fe1cff36a5563d10786c41d864fa&quot;, &quot;artifacts/m2/baseline/20261228-083259/0b-test_bird-greedy.jsonl&quot;: &quot;4da25a7af2462118b3b75530dadb95b161465f9db622a683fc29f00dc49ab5f9&quot;, &quot;artifacts/m2/baseline/20261228-083259/0b-test_spider-greedy.jsonl&quot;: &quot;26887a518b2ee895904b473b72d92bfdbfabe78e492ebf64dac141829c4d6e2e&quot;, &quot;artifacts/m2/baseline/20261228-083259/0b-test_spider_real-greedy.jsonl&quot;: &quot;80fb2dd1d23891e7f80b1d3b7463bc39f7e0b3d98dfa284840e2223779d8d0a1&quot;, &quot;artifacts/scaled_v2/eval/20261229-041327/3-test_bird-greedy.jsonl&quot;: &quot;4cc677b462aa35e8ec52ea077dc1e8a45b39f1b38fed9dced9ddf53393fe7205&quot;, &quot;artifacts/scaled_v2/eval/20261229-041327/3-test_spider-greedy.jsonl&quot;: &quot;af4361de373d50e63d55ccc349ad9af14dee6526c444c44af5a1f619fbf83511&quot;, &quot;artifacts/scaled_v2/eval/20261229-041327/3-test_spider_real-greedy.jsonl&quot;: &quot;87d1d276cdc9bfd7fd492c32e3c6e9e9d9e417a80d918592d67cd0bc91c66f4b&quot;, &quot;artifacts/scaled_v2/eval/20261229-044110/3-test_bird-k8.jsonl&quot;: &quot;080a2d2091446f5c8269965867bd16c6a1ede3c3d75e032d02d6c42fd246faa1&quot;}, &quot;manifest&quot;: &quot;70e8c9cecfd5780e1cad6a647ba61fe88759e3b99764c1167f7a0eaafed347a4&quot;, &quot;statistics_sha256&quot;: &quot;1b5c4afd6b9afd7394501e5a951a074785bd35b8152b44c7a8da40d29c80a66f&quot;, &quot;updates&quot;: {&quot;2&quot;: 80, &quot;3&quot;: 80, &quot;v2&quot;: 57}}</metadata>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="48" y="33" width="38" height="5" fill="#007D73"/>
+<text x="99" y="41" text-anchor="start" fill="#007D73" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">VERL-SQLAGENT    /    SCALED-V2 FOLLOW-UP</text>
+<text x="1430" y="42" text-anchor="end" fill="#4C6276" font-size="16" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">FIG.  V2.1</text>
+<text x="48" y="94" text-anchor="start" fill="#152B41" font-size="37" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Frozen execution accuracy across five policies</text>
+<text x="48" y="132" text-anchor="start" fill="#4C6276" font-size="19" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">BIRD-dev informed algorithm choice for Scaled-v2. Points show EX with 95% intervals from 20,000 paired database resamples.</text>
+<polyline points="48.00,158.00 1432.00,158.00" fill="none" stroke="#D8E2EB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="48.00,925.00 1432.00,925.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="953" text-anchor="start" fill="#4C6276" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">1 accelerator (64 GiB)   /   Updates 2, 3, v2: 80, 80, 57     Git 6594d1574224     Data 70e8c9cecfd5     Statistics 1b5c4afd6b9a</text>
+<circle cx="53" cy="193" r="6" fill="#53677C"/>
+<text x="69" y="199" text-anchor="start" fill="#53677C" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">0a  Single turn</text>
+<circle cx="330" cy="193" r="6" fill="#AD5219"/>
+<text x="346" y="199" text-anchor="start" fill="#AD5219" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">0b  Multi-turn</text>
+<circle cx="607" cy="193" r="6" fill="#007D73"/>
+<text x="623" y="199" text-anchor="start" fill="#007D73" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">2  Trajectory GRPO</text>
+<circle cx="884" cy="193" r="6" fill="#7540B5"/>
+<text x="900" y="199" text-anchor="start" fill="#7540B5" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">3  Turn credit</text>
+<circle cx="1161" cy="193" r="6" fill="#0E66AE"/>
+<text x="1177" y="199" text-anchor="start" fill="#0E66AE" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Scaled-v2</text>
+<polyline points="329.00,255.00 329.00,832.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="329.0" y="244" text-anchor="middle" fill="#4C6276" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">0</text>
+<polyline points="437.80,255.00 437.80,832.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="437.8" y="244" text-anchor="middle" fill="#4C6276" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">20</text>
+<polyline points="546.60,255.00 546.60,832.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="546.6" y="244" text-anchor="middle" fill="#4C6276" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">40</text>
+<polyline points="655.40,255.00 655.40,832.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="655.4" y="244" text-anchor="middle" fill="#4C6276" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">60</text>
+<polyline points="764.20,255.00 764.20,832.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="764.2" y="244" text-anchor="middle" fill="#4C6276" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">80</text>
+<polyline points="873.00,255.00 873.00,832.00" fill="none" stroke="#D8E2EB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="873.0" y="244" text-anchor="middle" fill="#4C6276" font-size="15" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">100</text>
+<text x="48" y="242" text-anchor="start" fill="#4C6276" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Data and model</text>
+<text x="1010" y="242" text-anchor="end" fill="#4C6276" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">EX (%)</text>
+<text x="1245" y="242" text-anchor="middle" fill="#4C6276" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">95% interval (%)</text>
+<rect x="45" y="266" width="1390" height="33" fill="#F2F6FA"/>
+<text x="53" y="289" text-anchor="start" fill="#152B41" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">BIRD-dev  /  1,534 questions</text>
+<text x="1421" y="289" text-anchor="end" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">v2 minus Arm 3    -2.87 pp    [-5.62, +0.54]</text>
+<text x="68" y="323" text-anchor="start" fill="#53677C" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Single turn</text>
+<polyline points="515.20,317.00 618.44,317.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="515.20,313.00 515.20,321.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="618.44,313.00 618.44,321.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="569.7926988265972" cy="317" r="5.5" fill="#53677C"/>
+<text x="1010" y="323" text-anchor="end" fill="#53677C" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">44.26</text>
+<text x="1245" y="323" text-anchor="middle" fill="#53677C" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[34.23, 53.21]</text>
+<text x="68" y="352" text-anchor="start" fill="#AD5219" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Multi-turn</text>
+<polyline points="492.31,346.00 587.09,346.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="492.31,342.00 492.31,350.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="587.09,342.00 587.09,350.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="542.4863102998696" cy="346" r="5.5" fill="#AD5219"/>
+<text x="1010" y="352" text-anchor="end" fill="#AD5219" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">39.24</text>
+<text x="1245" y="352" text-anchor="middle" fill="#AD5219" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[30.02, 47.44]</text>
+<text x="68" y="381" text-anchor="start" fill="#007D73" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Trajectory GRPO</text>
+<polyline points="521.05,375.00 629.43,375.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="521.05,371.00 521.05,379.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="629.43,371.00 629.43,379.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="579.013037809648" cy="375" r="5.5" fill="#007D73"/>
+<text x="1010" y="381" text-anchor="end" fill="#007D73" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">45.96</text>
+<text x="1245" y="381" text-anchor="middle" fill="#007D73" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[35.30, 55.23]</text>
+<text x="68" y="410" text-anchor="start" fill="#7540B5" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Turn credit</text>
+<polyline points="536.57,404.00 657.84,404.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="536.57,400.00 536.57,408.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="657.84,400.00 657.84,408.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="601.3546284224251" cy="404" r="5.5" fill="#7540B5"/>
+<text x="1010" y="410" text-anchor="end" fill="#7540B5" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">50.07</text>
+<text x="1245" y="410" text-anchor="middle" fill="#7540B5" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[38.16, 60.45]</text>
+<text x="68" y="439" text-anchor="start" fill="#0E66AE" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Scaled-v2</text>
+<polyline points="531.25,433.00 636.27,433.00" fill="none" stroke="#0E66AE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="531.25,429.00 531.25,437.00" fill="none" stroke="#0E66AE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="636.27,429.00 636.27,437.00" fill="none" stroke="#0E66AE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="585.7509778357237" cy="433" r="5.5" fill="#0E66AE"/>
+<text x="1010" y="439" text-anchor="end" fill="#0E66AE" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">47.20</text>
+<text x="1245" y="439" text-anchor="middle" fill="#0E66AE" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[37.18, 56.48]</text>
+<rect x="45" y="460" width="1390" height="33" fill="#F2F6FA"/>
+<text x="53" y="483" text-anchor="start" fill="#152B41" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Spider-dev  /  1,034 questions</text>
+<text x="1421" y="483" text-anchor="end" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">v2 minus Arm 3    -3.77 pp    [-5.92, -0.96]</text>
+<text x="68" y="517" text-anchor="start" fill="#53677C" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Single turn</text>
+<polyline points="669.42,511.00 762.75,511.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="669.42,507.00 669.42,515.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="762.75,507.00 762.75,515.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="714.6402321083172" cy="511" r="5.5" fill="#53677C"/>
+<text x="1010" y="517" text-anchor="end" fill="#53677C" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">70.89</text>
+<text x="1245" y="517" text-anchor="middle" fill="#53677C" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[62.58, 79.73]</text>
+<text x="68" y="546" text-anchor="start" fill="#AD5219" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Multi-turn</text>
+<polyline points="604.18,540.00 684.67,540.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="604.18,536.00 604.18,544.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="684.67,536.00 684.67,544.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="641.5106382978724" cy="540" r="5.5" fill="#AD5219"/>
+<text x="1010" y="546" text-anchor="end" fill="#AD5219" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">57.45</text>
+<text x="1245" y="546" text-anchor="middle" fill="#AD5219" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[50.58, 65.38]</text>
+<text x="68" y="575" text-anchor="start" fill="#007D73" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Trajectory GRPO</text>
+<polyline points="633.84,569.00 719.15,569.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="633.84,565.00 633.84,573.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="719.15,565.00 719.15,573.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="676.2340425531916" cy="569" r="5.5" fill="#007D73"/>
+<text x="1010" y="575" text-anchor="end" fill="#007D73" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">63.83</text>
+<text x="1245" y="575" text-anchor="middle" fill="#007D73" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[56.04, 71.72]</text>
+<text x="68" y="604" text-anchor="start" fill="#7540B5" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Turn credit</text>
+<polyline points="676.44,598.00 767.17,598.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="676.44,594.00 676.44,602.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="767.17,594.00 767.17,602.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="722.0058027079303" cy="598" r="5.5" fill="#7540B5"/>
+<text x="1010" y="604" text-anchor="end" fill="#7540B5" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">72.24</text>
+<text x="1245" y="604" text-anchor="middle" fill="#7540B5" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[63.87, 80.55]</text>
+<text x="68" y="633" text-anchor="start" fill="#0E66AE" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Scaled-v2</text>
+<polyline points="659.36,627.00 747.65,627.00" fill="none" stroke="#0E66AE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="659.36,623.00 659.36,631.00" fill="none" stroke="#0E66AE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="747.65,623.00 747.65,631.00" fill="none" stroke="#0E66AE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="701.4874274661508" cy="627" r="5.5" fill="#0E66AE"/>
+<text x="1010" y="633" text-anchor="end" fill="#0E66AE" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">68.47</text>
+<text x="1245" y="633" text-anchor="middle" fill="#0E66AE" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[60.73, 76.96]</text>
+<rect x="45" y="654" width="1390" height="33" fill="#F2F6FA"/>
+<text x="53" y="677" text-anchor="start" fill="#152B41" font-size="18" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Spider-Realistic  /  508 questions</text>
+<text x="1421" y="677" text-anchor="end" fill="#152B41" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">v2 minus Arm 3    -4.33 pp    [-7.66, -0.71]</text>
+<text x="68" y="711" text-anchor="start" fill="#53677C" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Single turn</text>
+<polyline points="606.31,705.00 758.61,705.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="606.31,701.00 606.31,709.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="758.61,701.00 758.61,709.00" fill="none" stroke="#53677C" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="674.8897637795276" cy="705" r="5.5" fill="#53677C"/>
+<text x="1010" y="711" text-anchor="end" fill="#53677C" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">63.58</text>
+<text x="1245" y="711" text-anchor="middle" fill="#53677C" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[50.98, 78.97]</text>
+<text x="68" y="740" text-anchor="start" fill="#AD5219" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Multi-turn</text>
+<polyline points="553.26,734.00 673.94,734.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="553.26,730.00 553.26,738.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="673.94,730.00 673.94,738.00" fill="none" stroke="#AD5219" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="606.3543307086613" cy="734" r="5.5" fill="#AD5219"/>
+<text x="1010" y="740" text-anchor="end" fill="#AD5219" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">50.98</text>
+<text x="1245" y="740" text-anchor="middle" fill="#AD5219" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[41.22, 63.41]</text>
+<text x="68" y="769" text-anchor="start" fill="#007D73" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Trajectory GRPO</text>
+<polyline points="601.35,763.00 731.38,763.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="601.35,759.00 601.35,767.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="731.38,759.00 731.38,767.00" fill="none" stroke="#007D73" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="657.7559055118111" cy="763" r="5.5" fill="#007D73"/>
+<text x="1010" y="769" text-anchor="end" fill="#007D73" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">60.43</text>
+<text x="1245" y="769" text-anchor="middle" fill="#007D73" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[50.07, 73.97]</text>
+<text x="68" y="798" text-anchor="start" fill="#7540B5" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">Turn credit</text>
+<polyline points="633.91,792.00 762.61,792.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="633.91,788.00 633.91,796.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="762.61,788.00 762.61,796.00" fill="none" stroke="#7540B5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="694.1653543307086" cy="792" r="5.5" fill="#7540B5"/>
+<text x="1010" y="798" text-anchor="end" fill="#7540B5" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">67.13</text>
+<text x="1245" y="798" text-anchor="middle" fill="#7540B5" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[56.05, 79.71]</text>
+<text x="68" y="827" text-anchor="start" fill="#0E66AE" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">Scaled-v2</text>
+<polyline points="611.37,821.00 745.90,821.00" fill="none" stroke="#0E66AE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="611.37,817.00 611.37,825.00" fill="none" stroke="#0E66AE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="745.90,817.00 745.90,825.00" fill="none" stroke="#0E66AE" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="670.6062992125984" cy="821" r="5.5" fill="#0E66AE"/>
+<text x="1010" y="827" text-anchor="end" fill="#0E66AE" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="700" xml:space="preserve">62.80</text>
+<text x="1245" y="827" text-anchor="middle" fill="#0E66AE" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">[51.91, 76.64]</text>
+<text x="50" y="886" text-anchor="start" fill="#4C6276" font-size="17" font-family="DejaVu Sans, sans-serif" font-weight="400" xml:space="preserve">BIRD-dev uses 11 databases. Spider-dev and Spider-Realistic share databases. All three use SQLite result-set matching.</text>
+</svg>
