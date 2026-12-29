@@ -8,7 +8,7 @@ import subprocess
 import time
 from pathlib import Path
 
-from verl_sqlagent.m1 import single, runtime
+from verl_sqlagent.m1 import runtime, single
 
 
 def process_inventory():

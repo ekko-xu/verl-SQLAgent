@@ -4,7 +4,7 @@ import json
 import os
 import subprocess
 
-from verl_sqlagent.m1 import single, runtime
+from verl_sqlagent.m1 import runtime, single
 
 
 def main():

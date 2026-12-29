@@ -11,14 +11,14 @@
       "sha256": "fb0ebbb22da58e63154ab2a487c41357464218a38175d2c8dbdf74ed78da790e"
     },
     "README.md": {
-      "bytes": 4470,
+      "bytes": 5832,
       "mode": "100644",
-      "sha256": "36ef0391f4fc175d269a1307f90a37c336261fd883f6d108dffa45aafff8d79b"
+      "sha256": "02d8a77aa4a5d45cff4c3df6327aad96e4ce5c502e11147db672e247d8fe8072"
     },
     "artifacts/final/SHA256SUMS": {
       "bytes": 519,
       "mode": "100644",
-      "sha256": "34aeaca9eb7d10b707b7332e14fdf65b9d4ca87ced3f67f5221bd448c0477b9a"
+      "sha256": "ba7ed40decaa15e14d71703aac34890d8b2653391a9d4835623aa37e993c215a"
     },
     "artifacts/final/figures/01_execution.svg": {
       "bytes": 32836,
@@ -41,9 +41,9 @@
       "sha256": "5971a167fc244fab8afa6ebdea467890a11499b097fd6bb0b22ec32d23aba80f"
     },
     "artifacts/final/report.md": {
-      "bytes": 24355,
+      "bytes": 24354,
       "mode": "100644",
-      "sha256": "1d0200e50baa5fcbef03b460221528d14dfb309c63e5cf8957fd041b7e6fbc12"
+      "sha256": "4aedf9fd764267745aba7998412f61c2a00cd9a544b069ed4210ea33a11189cd"
     },
     "artifacts/final/statistics.json": {
       "bytes": 339695,
@@ -71,14 +71,14 @@
       "sha256": "8f45e465bda75694e6d64ae6298fd00ed9c646cef277f6e8d55888a20e4b7cbc"
     },
     "artifacts/scaled_v2/REPORT.md": {
-      "bytes": 24702,
+      "bytes": 24696,
       "mode": "100644",
-      "sha256": "3345bedc4c91a45b26b1a126ca584cc03d74185d84f135eaeeeab4dcfa155100"
+      "sha256": "d29ab775f7c92d03f058852c964ece3645c30457140a7e23445ff3a228ab41aa"
     },
     "artifacts/scaled_v2/SHA256SUMS": {
       "bytes": 334,
       "mode": "100644",
-      "sha256": "b1c78128c6a2ffc79fb58164acacdceb3131d01bae253352b39680f44d751f19"
+      "sha256": "24db1c7ffee0f900aab0f1934eacf4fccc8e0247e4968beb4bf17483d2b70c3a"
     },
     "artifacts/scaled_v2/figures/comparison.svg": {
       "bytes": 25857,
@@ -136,29 +136,29 @@
       "sha256": "6bd6cdb9b465ca93ce18c7021259441b58c1bba1b5ccfd2cdca6c9d227bf6a80"
     },
     "docs/M1_REPORT.md": {
-      "bytes": 6840,
+      "bytes": 6827,
       "mode": "100644",
-      "sha256": "ef6018cbfbd9a83a270cf93dcee009a4b57bb75f71fe2a63339b25c424a60ccc"
+      "sha256": "cae32fe1644703ff4d09f02bdc3fd66f07bdcf4a8725f032a5877ccd5af7e36a"
     },
     "docs/REPRODUCE.md": {
-      "bytes": 1211,
+      "bytes": 1249,
       "mode": "100644",
-      "sha256": "c149d7faa77d4e27d4787d62870bec30cbacda95385c0de756d109ae670ca33e"
+      "sha256": "b977e85f0a83429843219abd9bb35509823a6729a53a3283775b98d6a0866052"
     },
     "docs/RESULTS.md": {
-      "bytes": 7208,
+      "bytes": 7179,
       "mode": "100644",
-      "sha256": "9184cad37160ea7869fa6c6d418ea272044c2eeb08c1eaa0198063670fd17720"
+      "sha256": "499546922328532741b045915eabe6601391ae7afb7baa4c5aa7fd17212277aa"
     },
     "docs/TRAINING.md": {
-      "bytes": 5415,
+      "bytes": 5445,
       "mode": "100644",
-      "sha256": "2eee31873154d1a2005c0830af1f76d6ce8189ac5d8687770a83c188b3feb71d"
+      "sha256": "c6816cf549500ef82a875b322694fce836c58d6ad7dcb447f28c88b42180c762"
     },
     "docs/VERL_COMPAT.md": {
-      "bytes": 11164,
+      "bytes": 11128,
       "mode": "100644",
-      "sha256": "f3349a793f9333a8667386024e9166557cd32f2aa258b15387d5e0fa40f3eb2a"
+      "sha256": "5dadf77bf74b7d4cc597780bffa0f53963e812e9f20f2dc69a5996f32e890982"
     },
     "pyproject.toml": {
       "bytes": 1394,
@@ -183,12 +183,12 @@
     "scripts/check_release.py": {
       "bytes": 2193,
       "mode": "100644",
-      "sha256": "f2e44dafd4628a5e5448da718256f06d39f2aae7c935288eb9e5350bb89f5e0f"
+      "sha256": "7e95a386a2e691f00c71d891f24feedb38019a83c0ba5a67b4fa514e452f37d1"
     },
     "scripts/check_single.py": {
       "bytes": 3902,
       "mode": "100644",
-      "sha256": "d04c1169e8e2335f74a3fbb9f324ecdf357a9189c165c7d9921a308fd31db0c4"
+      "sha256": "af1fb7aaa9bf4fe201d87274b581d156e37b5f1c57e6662e6f3cc7cfa23fbe0a"
     },
     "scripts/check_validation_cpu.py": {
       "bytes": 4012,
@@ -263,7 +263,7 @@
     "scripts/probe_triton_device.py": {
       "bytes": 2297,
       "mode": "100644",
-      "sha256": "7346b3c04e0c6e2e152f57e6c0c2c53f323559c2cf54f29ad093e5b93d438356"
+      "sha256": "b2916b53a670b45f710652fb0a8ddfe807b81bc741d9fabd9743db20943fe723"
     },
     "scripts/receive_data.py": {
       "bytes": 4263,
@@ -298,7 +298,7 @@
     "scripts/report_scaled.py": {
       "bytes": 3360,
       "mode": "100644",
-      "sha256": "b96d15cf1c9cc51c88b009a04069b2ac6a09ec8b041b777a86d2da37cedd5e55"
+      "sha256": "12f7cee9c57d7c494be5f4488dc4e19348832fce9e828d01e61e62da94a86ad3"
     },
     "scripts/run_day0_verl_smoke.py": {
       "bytes": 2613,
@@ -349,6 +349,11 @@
       "bytes": 1586,
       "mode": "100755",
       "sha256": "dd38f1d806361704a0eed5bccf9a55607863c9bc8f202d8cd1f77da628193331"
+    },
+    "scripts/verify_publication.py": {
+      "bytes": 956,
+      "mode": "100644",
+      "sha256": "4e58c405af9d3a394f0cd064b39049e73039f0c626c65754811c484453c7865c"
     },
     "scripts/verify_single_data.py": {
       "bytes": 827,
@@ -528,7 +533,7 @@
     "src/verl_sqlagent/m1/day0_config.py": {
       "bytes": 5719,
       "mode": "100644",
-      "sha256": "30fb91b34b4854a4dda1bf0044ac7fdbbae12396e104b80f11bb2243399154e7"
+      "sha256": "a8947f588c094313523145e3224a61f6272e258ca1a10fdad3d3ddb445d9df40"
     },
     "src/verl_sqlagent/m1/day0_report.py": {
       "bytes": 7566,
@@ -538,7 +543,7 @@
     "src/verl_sqlagent/m1/day1_data.py": {
       "bytes": 3301,
       "mode": "100644",
-      "sha256": "13eef1c1d4fcf37f44475fcd1294e6000906fc7dec91b136475dfe863e6a77ed"
+      "sha256": "682e3564780a1da8983ea36648b9970c57a155d102a3c9ec4694fde46a10e399"
     },
     "src/verl_sqlagent/m1/day1_metrics.py": {
       "bytes": 6262,
@@ -738,7 +743,7 @@
     "src/verl_sqlagent/scaled/plan.py": {
       "bytes": 6712,
       "mode": "100644",
-      "sha256": "fe5703841b99130c8de7cc0030768274d51c4b90de92bc4541a9f6e5baf38d9a"
+      "sha256": "f3cad46c8a2c472fe01b2387a55920adf0c867295f1a0a80e68c0800dcb51691"
     },
     "src/verl_sqlagent/scaled/report.py": {
       "bytes": 11971,

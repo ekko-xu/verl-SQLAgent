@@ -56,7 +56,7 @@ PASS | artifacts/cpu_smoke/report.md | artifacts/cpu_smoke/statistics.json
 
 三条完整合成库真实生成轨迹、分段及逐 token 掩码在该目录的 examples.txt，原数组见 traces-*.jsonl 和 actor-*.jsonl。
 
-每步用时截至权重同步完成，显存单位为 MiB。整卡峰值来自约 0.4 秒间隔的 DEVICE sysfs mem_info_vram_used 采样，可能漏掉更短的尖峰。
+每步用时截至权重同步完成，显存单位为 MiB。整卡峰值来自约 0.4 秒间隔的 设备 sysfs mem_info_vram_used 采样，可能漏掉更短的尖峰。
 - 第 1 步用时 364.62 秒，平均绝对 logprob 差 0.0069036，工具观察 83 次，适配器 B 矩阵摘要变化为 True。
 - 第 2 步用时 302.54 秒，平均绝对 logprob 差 0.0091799，工具观察 95 次，适配器 B 矩阵摘要变化为 True。
 - actor rank 0 的 PyTorch allocated / reserved 峰值为 15913.1 / 26746.0 MiB。
@@ -89,5 +89,4 @@ Pass@1 为全部候选正确率，Pass@8 为每题至少有一次正确的比例
 
 核验项 {"base_range": false, "pass_gap": true, "mixed_groups": true, "format_and_tool": true}。
 
-原定目标为单轮 EX 25%–55%、Pass@8 与 Pass@1 相差至少 15 个百分点、混合组至少 35%、合规至少 70%。本次用户指定低于 8 个百分点或混合组低于 20% 硬止损。合规率不足 70% 时要求统一的纯训练集格式热身。
-
+原定目标为单轮 EX 25%–55%、Pass@8 与 Pass@1 相差至少 15 个百分点、混合组至少 35%、合规至少 70%。预设低于 8 个百分点或混合组低于 20% 硬止损。合规率不足 70% 时要求统一的纯训练集格式热身。

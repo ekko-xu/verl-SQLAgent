@@ -282,4 +282,3 @@ Arm 3 训练提交 f0419b3bd7a5c51044eef7e0a92668b8e4549cd8，训练记录 artif
 | artifacts/evaluation/frozen/20261228-163039/3-test_bird-k8.jsonl | 2400 | 98c505d61ba3 | f10b788c0a233130 |
 | artifacts/evaluation/frozen/20261228-163039/3-test_spider-greedy.jsonl | 1034 | 98c505d61ba3 | ba060a5498487e96 |
 | artifacts/evaluation/frozen/20261228-163039/3-test_spider_real-greedy.jsonl | 508 | 98c505d61ba3 | 2d7f46a8c5cd41b6 |
-

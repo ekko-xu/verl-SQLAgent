@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from verl_sqlagent.m1 import single, runtime  # noqa: E402
+from verl_sqlagent.m1 import runtime, single  # noqa: E402
 
 
 def main():

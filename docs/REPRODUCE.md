@@ -9,6 +9,7 @@ uv sync --locked
 uv run ruff check src scripts tests
 uv run pytest -q
 uv run python scripts/run_smoke_cpu.py --out artifacts/cpu_smoke
+python3 scripts/verify_publication.py
 ```
 
 ## 校验文件
